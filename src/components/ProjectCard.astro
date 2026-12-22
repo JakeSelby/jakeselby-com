@@ -43,6 +43,7 @@ const {
 } = Astro.props;
 
 const isCompact = variant === 'compact';
+const hasLinks = Boolean(links.app || links.pitch || links.repo || links.community);
 const displayStack = isCompact ? stack.slice(0, 3) : stack;
 const Heading = headingLevel;
 ---
@@ -104,6 +105,7 @@ const Heading = headingLevel;
   </ul>
 
   <!-- Link row -->
+  {hasLinks && (
   <div
     class:list={[
       'flex gap-3 mt-5',
@@ -170,6 +172,7 @@ const Heading = headingLevel;
       </a>
     )}
   </div>
+  )}
 </article>
 
 <style>
