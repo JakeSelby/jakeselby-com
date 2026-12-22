@@ -11,8 +11,8 @@ const experience = [
     bullets: [
       'Co-led a major engineering reorg with the SVP of Engineering — built out the Workflow Org structure post-acquisition with 5 teams across App Platform, ContractIQ/Network Modeler, Population Management, Whole Person Care/Light Brigade, and cross-cutting Solution Architects + Data Engineering.',
       'Personally introduced Cursor, agentic coding, and spec-driven design (now the default engineering practice across the Workflow Org) into Arcadia post-acquisition.',
-      'Co-designed Arcadia\'s Wave SDLC framework with the SVP of Engineering — the org-wide delivery methodology for the Workflow Org.',
-      'Sole owner of the agentic delivery system built on top of Wave — designed and maintains the full agentic knowledge and skill infrastructure: PRD authoring, spec generation, estimation, sprint kickoff, release documentation, and more.',
+      'Designed and implemented Arcadia\'s Wave SDLC framework, the org-wide delivery methodology for the Workflow Org, from the CTO\'s high-level idea.',
+      'Designed and lead the agentic delivery system built on top of Wave: the full agentic knowledge and skill infrastructure for PRD authoring, spec generation, estimation, sprint kickoff, release documentation, and more.',
       'Authored and substantively edited PRDs and SPECs across 8 different initiatives in the past 18 months.',
       'Personally scaffolded Arcadia\'s shared agent infrastructure monorepo (Nx) — typed service clients, shared packages, and GitHub App–based CI for agent workflows across teams.',
       'Shipped production care-management backend features end-to-end — architected and delivered agentically while running a 48-person org.',
@@ -27,10 +27,11 @@ const experience = [
     location: 'Arlington, VA (hybrid)',
     note: 'Jul 2024 – Feb 2025 post-acquisition at Arcadia',
     bullets: [
+      'Joined as employee #7. Went from managing 2 other engineers to leading 50, and owned the entire tech department, including compliance and infosec.',
       'Led the engineering org through acquisition by Arcadia (July 2024) and integration through the Feb 2025 Workflow Org transition. Owned all of R&D except product and analytics — software engineering, data engineering, DevOps, infosec.',
       'Grew the CareJourney engineering org from 20 at promotion to a peak of 50, with 40 at acquisition.',
       'Overhauled the legacy data lake — replaced EMR, Presto, Apache Hive, and a custom Python orchestration engine with Airflow and Snowflake; dramatically reduced cost and processing time.',
-      'Co-designed and led the full web platform from scratch — replacing a legacy Java app and Tableau dashboards; owned architecture end-to-end (Lambda compute, DynamoDB, OpenSearch, data pipelines, API design, deployment, and CI/CD).',
+      'Designed and led the build of the full web platform from scratch, replacing a legacy Java app and Tableau dashboards; owned architecture end-to-end (Lambda compute, DynamoDB, OpenSearch, data pipelines, API design, deployment, and CI/CD).',
       'Stack: Snowflake, MWAA/Apache Airflow, AWS Lambda + Serverless Framework, DynamoDB, OpenSearch, React + Next.js, CircleCI.',
     ],
   },
@@ -74,13 +75,24 @@ const earlier = [
 
 const personalProjects = [
   {
-    name: 'Cortex / Consul',
-    period: 'Active build, 2026',
-    description: 'Agentic-AI platform — Cortex (substrate) + Consul (EA). Solo-built with full BMAD PRD/architecture: Hono agent-runtime, Next.js BFF, MCP server (OAuth, 17-tool registry), pgvector memory, iOS + Mac surfaces, production ECS deploy.',
+    name: 'Model Citizen and ruleprobe',
+    period: 'Open source, 2026',
+    description: 'The control plane for coding agents. Model Citizen keeps rules, skills, roles and stances in one place, projects them into Claude Code and Codex, enforces them with hooks, and tracks what every session did and spent: 22 releases and 530 merged pull requests since September 2026. ruleprobe reads the transcripts agents already write and counts which rules actually fire, with every detector scored against a labelled corpus.',
+    url: 'https://model-citizen.dev',
+  },
+  {
+    name: 'Cortex',
+    period: 'Built 2026, in founder dogfood',
+    description: 'Agent memory, rules and trust over MCP. Today: per-user memory on pgvector, behavioural rules with lifecycle management, a 30-tool MCP server (OAuth) and an action ledger with provenance, deployed on ECS. The designed vision: graduated trust, where an agent earns autonomy per counterparty. Trust changes are manual today.',
+  },
+  {
+    name: 'Learning Graph',
+    period: 'In development, 2026',
+    description: 'An open learning graph for early literacy and numeracy, ages 4 to 6, built for AI tutors and agents: micro-topics joined by typed prerequisite links, each with a reason and its provenance. GraphQL and MCP platform, LLM authoring pipeline, row-level security proven by property tests. Pilot data is placeholder; the first release is not out.',
   },
   {
     name: 'Groundwork',
-    period: 'Designed and built, 2026; donating to a movement org',
+    period: 'Designed and built, 2026; a deployed proof of concept without a home today',
     description: 'NGP VAN alternative for challenger campaigns — voter file, canvassing API, offline-first iOS app (Swift/GRDB). BMAD brief + Nx monorepo.',
     url: 'https://groundwork.jakeselby.com',
   },
@@ -161,7 +173,7 @@ const skillGroups = [
           <strong class="font-semibold text-fg">Technical breadth across paradigms</strong> — greenfielded CareJourney's production data platform (Snowflake, Airflow, Lambda, serverless APIs); at Arcadia, inherited and modernized a TypeScript/NestJS/Kotlin/Postgres/EKS estate while shipping care-management features and agentic delivery infrastructure.
         </li>
         <li class="font-body text-base text-fg-2 leading-relaxed pl-4 border-l-2 border-[var(--color-border)]">
-          <strong class="font-semibold text-fg">Building with LLMs since ChatGPT launched (Nov 2022), agent-first ever since</strong> — Anthropic Claude 2 hackathon (2023); 50+ personal AI/LLM repositories; current trio of Cortex (substrate), Consul (EA), and Groundwork (civic infrastructure), all solo-built with full BMAD product theses.
+          <strong class="font-semibold text-fg">Building with LLMs since ChatGPT launched (Nov 2022), agent-first ever since</strong>: Anthropic Claude 2 hackathon (2023). Author of Model Citizen, the open-source control plane for coding agents: 22 releases and 530 merged pull requests since September 2026. More than 1,000 merged pull requests across 40+ personal repositories, most of it shipped with coding agents in 2026.
         </li>
         <li class="font-body text-base text-fg-2 leading-relaxed pl-4 border-l-2 border-[var(--color-border)]">
           <strong class="font-semibold text-fg">Lived experience on every side</strong> — Obama 2012 field organizer → DNC research analyst → DNC data engineer → CareJourney SE → Director → VPE → Arcadia VPE.
