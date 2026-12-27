@@ -7,17 +7,40 @@ const experience = [
     role: 'Vice President of Engineering',
     dateRange: 'Feb 2025 – Present',
     location: 'Hyattsville, MD (hybrid/remote)',
-    note: '48-person Workflow Org · Reports to CTO',
-    bullets: [
-      'Co-led a major engineering reorg with the SVP of Engineering: built out the Workflow Org structure post-acquisition with 5 teams across App Platform, ContractIQ/Network Modeler, Population Management, Whole Person Care/Light Brigade, and cross-cutting Solution Architects + Data Engineering.',
-      'Personally introduced Cursor, agentic coding, and spec-driven design (now the default engineering practice across the Workflow Org) into Arcadia post-acquisition.',
-      'Designed and implemented Arcadia\'s Wave SDLC framework, the org-wide delivery methodology for the Workflow Org, from the CTO\'s high-level idea.',
-      'Designed and lead the agentic delivery system built on top of Wave: the full agentic knowledge and skill infrastructure for PRD authoring, spec generation, estimation, sprint kickoff, release documentation, and more.',
-      'Authored and substantively edited PRDs and SPECs across 8 different initiatives in the past 18 months.',
-      'Personally scaffolded Arcadia\'s shared agent infrastructure monorepo (Nx): typed service clients, shared packages, and GitHub App–based CI for agent workflows across teams.',
-      'Shipped production care-management backend features end-to-end, architected and delivered agentically while running a 48-person org.',
-      'Key technical owner of Arcadia\'s new agentic Care Platform buildout (tasks, notifications, scheduling, assignments, care plans, and orchestration APIs).',
-      'Stack: TypeScript, NestJS, React, Kotlin, PostgreSQL, AWS (EKS, ECS), Kubernetes, Terraform, Auth0, dbt, Cursor + Claude + MCP, GitHub Actions.',
+    note: '48-person Workflow Org · Owns applied AI · Reports to CTO',
+    groups: [
+      {
+        label: 'Applied AI',
+        bullets: [
+          'Owns Arcadia\'s applied AI workstream since mid-2025: everything built on its shared agent platform, with two principal engineers.',
+          'Leads the agents in Arcadia\'s products, their architectures and external integrations, and development strategy for evaluation workflows, agent identity, authorization and scoping, MCP architectures, and agent knowledge graphs and systems.',
+          'Designed and built a clinical knowledge service, and the proof of concept and evaluation passes for a clinical summary agent.',
+          'Designed and built the agentic middleware for Arcadia\'s applications, and scaffolded the shared agent infrastructure monorepo (Nx): typed service clients, shared packages, and GitHub App–based CI.',
+          'Built the agentic flows in Arcadia\'s frontends across four agent products: a care manager agent, a contract analytics agent, a customer portal agent workspace, and a release console.',
+        ],
+      },
+      {
+        label: 'Agentic SDLC',
+        bullets: [
+          'Owns the agentic SDLC the entire engineering org now builds on: 150+ repositories, 160 contributors, 80+ PRD and spec authors.',
+          'Started it: first to bring Cursor to the org after the acquisition, then agentic coding and spec-driven design.',
+          'Introduced rules, skills and hooks for coding agents, and wrote the first shared package (Feb 2026).',
+          'Designed and implemented the Wave SDLC, the org-wide delivery methodology for the Workflow Org, from the CTO\'s high-level idea.',
+          'Designed and lead the agentic delivery system built on top of Wave: the full agentic knowledge and skill infrastructure for PRD authoring, spec generation, estimation, sprint kickoff, release documentation, and more.',
+          'Now leading the design of Arcadia\'s software factory, where coding agents deliver changes end to end: patching first, then bug fixes and small customer requests, then full features.',
+          'Authored and substantively edited PRDs and SPECs across 8 initiatives; owns the release and feature-flag policies.',
+        ],
+      },
+      {
+        label: 'Architecture and organization',
+        bullets: [
+          'Architect and owner of the entire stack behind the Workflow Org\'s 13 product lines: designed the new architecture, its implementation, and the access-control model that became a cross-team reference design.',
+          'Oversaw the end-to-end rebuild of the company\'s flagship frontend, delivered by his team in under a year.',
+          'Brought in feature flagging, canary and blue/green deploys, and other DevOps essentials.',
+          'Key technical owner of the new agentic Care Platform buildout: tasks, scheduling, care plans, and orchestration APIs.',
+          'Leads 2 directors and 5 to 7 teams; co-led the post-acquisition reorg with the SVP of Engineering that built this structure.',
+        ],
+      },
     ],
   },
   {
@@ -27,12 +50,11 @@ const experience = [
     location: 'Arlington, VA (hybrid)',
     note: 'Jul 2024 – Feb 2025 post-acquisition at Arcadia',
     bullets: [
-      'Joined as employee #7. Went from managing 2 other engineers to leading 50, and owned the entire tech department, including compliance and infosec.',
-      'Led the engineering org through acquisition by Arcadia (July 2024) and integration through the Feb 2025 Workflow Org transition. Owned all of R&D except product and analytics: software engineering, data engineering, DevOps, infosec.',
-      'Grew the CareJourney engineering org from 20 at promotion to a peak of 50, with 40 at acquisition.',
+      'Went from managing 2 other engineers to leading 50, and owned the entire tech department, including compliance and infosec.',
+      'Led the engineering org through acquisition by Arcadia (July 2024) and integration through the Feb 2025 Workflow Org transition; grew it from 20 at promotion to a peak of 50, with 40 at acquisition.',
       'Overhauled the legacy data lake: replaced EMR, Presto, Apache Hive, and a custom Python orchestration engine with Airflow and Snowflake; dramatically reduced cost and processing time.',
-      'Designed and led the build of the full web platform from scratch, replacing a legacy Java app and Tableau dashboards; owned architecture end-to-end (Lambda compute, DynamoDB, OpenSearch, data pipelines, API design, deployment, and CI/CD).',
-      'Stack: Snowflake, MWAA/Apache Airflow, AWS Lambda + Serverless Framework, DynamoDB, OpenSearch, React + Next.js, CircleCI.',
+      'Designed and led the build of the full web platform from scratch, replacing a legacy Java app and Tableau dashboards.',
+      'Spoke at a major data-cloud vendor\'s 2022 conference on building a security-certified, multi-tenant healthcare data platform.',
     ],
   },
   {
@@ -42,25 +64,22 @@ const experience = [
     location: 'Arlington, VA',
     note: 'Team of 7 at promotion, grew to 20 by VPE promotion',
     bullets: [
-      'Built CareJourney\'s entire frontend web presence from scratch, replacing legacy Tableau dashboards with a modern React/Next.js product.',
-      'Led major data processing architecture redesigns, with significant gains in speed and cost.',
-      'Designed a fully serverless implementation (AWS Lambda + Serverless Framework + DynamoDB + OpenSearch) still running since the July 2024 acquisition with near-zero active support.',
+      'Built CareJourney\'s entire frontend web presence from scratch, replacing legacy Tableau dashboards with React/Next.js.',
+      'Designed a fully serverless implementation still running since the July 2024 acquisition with near-zero active support.',
     ],
   },
   {
     company: 'CareJourney',
     role: 'Software Engineer',
     dateRange: 'Jan 2017 – Aug 2019',
-    location: 'Arlington, VA',
     bullets: [
-      'Built CareJourney\'s early data pipeline and frontend foundations. Owned key product lines end-to-end as one of the first engineers.',
+      'Joined as employee #7. Built CareJourney\'s early data pipeline and frontend foundations, and owned key product lines end-to-end.',
     ],
   },
   {
     company: 'Democratic National Committee',
     role: 'Data Engineer',
     dateRange: 'May 2015 – Jan 2017',
-    location: 'Washington, DC',
     bullets: [
       'Built and maintained the entire voter-contact data integration system between the DNC, the 2016 Democratic presidential campaign, and NGP VAN. Pipelines for: volunteer-entered field activity → DNC; data-science-team output → merged voter file → push back to NGP VAN and the campaign\'s other data servers. Top-of-cycle production data engineering at presidential-campaign stakes.',
     ],
@@ -70,57 +89,59 @@ const experience = [
 const earlier = [
   'Field Organizer, Obama for America, VA (2012)',
   'Data & Analytics Associate, 270 Strategies (2013–14)',
-  'Research Analyst, DNC Research (2014–15)',
+  'Research Analyst, DNC (2014–15)',
 ];
 
 const personalProjects = [
   {
-    name: 'Model Citizen and ruleprobe',
+    name: 'Model Citizen',
     period: 'Open source, 2026',
-    description: 'The control plane for coding agents. Model Citizen keeps rules, skills, roles and stances in one place, projects them into Claude Code and Codex, enforces them with hooks, and tracks what every session did and spent: 22 releases and 530 merged pull requests since September 2026. ruleprobe reads the transcripts agents already write and counts which rules actually fire, with every detector scored against a labelled corpus.',
+    description: 'Control plane for coding agents: one source of rules, skills, roles, hooks and cost policy, projected into Claude Code and Codex. Grades every shell command by risk before it runs, syncs config reversibly, and benchmarks its own cost per passing task against a bare agent. 22 releases, 530 merged pull requests and about 5,800 tests since September 2026.',
     url: 'https://model-citizen.dev',
+  },
+  {
+    name: 'ruleprobe',
+    period: 'Open source, 2026',
+    description: 'Measures which agent rules actually fire, from Claude Code, Codex and Gemini CLI transcripts. Every detector is scored against labelled and held-out corpora, and the weak results are published too. No dependencies, about 1,400 tests.',
+    url: 'https://ruleprobe.jakeselby.com',
   },
   {
     name: 'Cortex',
     period: 'Built 2026, in founder dogfood',
-    description: 'Agent memory, rules and trust over MCP. Today: per-user memory on pgvector, behavioural rules with lifecycle management, a 30-tool MCP server (OAuth) and an action ledger with provenance, deployed on ECS. The designed vision: graduated trust, where an agent earns autonomy per counterparty. Trust changes are manual today.',
+    description: 'Agent memory, rules and trust over a 30-tool MCP server. Working today: memory encrypted with per-tenant keys, extraction of entities, relations and rule candidates, rank-fused retrieval, a typed tool registry, and an action ledger with provenance, deployed on ECS. Designed next: graduated trust, where an agent earns autonomy per counterparty; trust changes are manual today.',
   },
   {
     name: 'Learning Graph',
     period: 'In development, 2026',
-    description: 'An open learning graph for early literacy and numeracy, ages 4 to 6, built for AI tutors and agents: micro-topics joined by typed prerequisite links, each with a reason and its provenance. GraphQL and MCP platform, LLM authoring pipeline, row-level security proven by property tests. Pilot data is placeholder; the first release is not out.',
+    description: 'An open knowledge graph for early literacy and numeracy, built for AI tutors and agents: micro-topics joined by typed prerequisite links with provenance. GraphQL and MCP platform with scope checks and tenant isolation proven by property tests; an LLM authoring pipeline with cross-model review, a spending cap and a gold-set harness; about 4,750 tests. Pilot data is placeholder; the first release is not out.',
   },
   {
     name: 'Groundwork',
     period: 'Designed and built, 2026; a deployed proof of concept without a home today',
-    description: 'NGP VAN alternative for challenger campaigns: voter file, canvassing API, offline-first iOS app (Swift/GRDB). BMAD brief + Nx monorepo.',
+    description: 'NGP VAN alternative for challenger campaigns: multi-tenant voter file with atomic ETL swaps, turf cutting by PostGIS clustering, canvassing API, offline-first iOS app (Swift/GRDB), and a Claude assistant on Bedrock. About 1,700 tests.',
     url: 'https://groundwork.jakeselby.com',
   },
 ];
 
 const skillGroups = [
   {
+    label: 'Applied AI & Agents',
+    skills: 'Product agent architecture and external integrations; agent evaluation (gold sets, held-out corpora); agent identity, authorization and scoping; MCP architecture and servers; knowledge graphs, memory and retrieval (pgvector); rules, skills and hooks for coding-agent fleets (Claude Code, Codex, Cursor).',
+  },
+  {
     label: 'Leadership & Architecture',
-    skills: '48-person org (2 directors; 5 to 7 teams under them, led by EMs and principal engineers), multi-quarter roadmaps, M&A leadership, performance management; distributed systems, multi-tenant SaaS, event-driven and serverless, agentic/MCP-first, multi-tenant access control (RLS, ABAC, tenant isolation).',
+    skills: 'Roadmaps, M&A leadership, performance management; distributed systems, multi-tenant SaaS, event-driven and serverless; multi-tenant access control (RLS, ABAC, tenant isolation); compliance and infosec.',
   },
   {
-    label: 'Agentic AI & Product',
-    skills: 'MCP server design (OAuth bearer, tool registry), single/multi-agent loops + hand-off, persistent memory (pgvector, episode-store), decision explainability, Cursor + Claude dev environment, BMAD spec-driven delivery; PRD + SPEC authoring, sprint/wave planning.',
-  },
-  {
-    label: 'Languages',
-    skills: 'TypeScript / JavaScript, Python, SQL, Kotlin, Bash, Swift, Java.',
-  },
-  {
-    label: 'Stack',
-    skills: 'TypeScript/NestJS/Hono/React/Next.js, Kotlin, PostgreSQL + pgvector, Snowflake, Airflow, AWS (Lambda, EKS, ECS), Terraform, Auth0, MCP.',
+    label: 'Languages & Platforms',
+    skills: 'TypeScript / JavaScript, Python, SQL, Kotlin, Bash, Swift, Java; NestJS, Hono, React/Next.js; PostgreSQL + pgvector, Snowflake, Airflow, dbt; AWS (Lambda, EKS, ECS), Kubernetes, Terraform, Auth0, MCP.',
   },
 ];
 ---
 
 <Layout
   title="Resume · Jake Selby"
-  description="Jake Selby resume: VP Engineering at Arcadia, agentic-AI builder, political tech and healthcare technology leader. CareJourney acquisition."
+  description="Jake Selby resume: VP Engineering and applied AI owner at Arcadia, agentic-AI builder, political tech and healthcare technology leader. CareJourney acquisition."
   currentPath="/resume"
 >
   <!-- PDF download button -->
@@ -155,10 +176,13 @@ const skillGroups = [
     <section aria-labelledby="summary-heading" class="mb-10">
       <h2 id="summary-heading" class="resume-section-heading">Summary</h2>
       <p class="font-body text-base text-fg-2 leading-relaxed">
-        Engineering leader who helped build CareJourney from early employee through its acquisition by
-        Arcadia; now runs a 48-person org. Early, hands-on builder of agentic systems: architects and
-        directs agents to ship production-quality software, authors spec-driven PRDs, and builds personal
-        agentic-AI products on the side. Spec-driven delivery, MCP, Cursor&nbsp;+&nbsp;Claude.
+        Runs a 48-person engineering org at Arcadia, a healthcare data company, as architect and owner of
+        its full stack. Owns the company's applied AI workstream and the agentic SDLC its entire
+        engineering org builds on; leads the agents in its products, their architectures and external
+        integrations, and development strategy for evaluation, agent identity and authorization, MCP,
+        and agent knowledge graphs. Hands-on: built Arcadia's agentic middleware and Model Citizen, an
+        open-source control plane for coding agents. Joined CareJourney as employee&nbsp;#7, grew
+        engineering to 50 and led it through acquisition. Earlier, built voter-data systems at the DNC.
       </p>
     </section>
 
@@ -167,16 +191,19 @@ const skillGroups = [
       <h2 id="highlights-heading" class="resume-section-heading">Selected Highlights</h2>
       <ul class="space-y-3 list-none p-0">
         <li class="font-body text-base text-fg-2 leading-relaxed pl-4 border-l-2 border-[var(--color-border)]">
-          <strong class="font-semibold text-fg">CareJourney acquisition (July 2024)</strong>: joined as employee&nbsp;#7 and helped build the company from the ground up into a $20M+ platform sold to Arcadia. As VPE, led engineering through the deal and owned IT/tech due diligence end-to-end.
+          <strong class="font-semibold text-fg">Applied AI at Arcadia</strong>: owns the agentic application middleware and the agents in its products. 347 merged changes in 31 days across four agent products with coding agents; two agents now in customer acceptance testing, more following.
         </li>
         <li class="font-body text-base text-fg-2 leading-relaxed pl-4 border-l-2 border-[var(--color-border)]">
-          <strong class="font-semibold text-fg">Technical breadth across paradigms</strong>: greenfielded CareJourney's production data platform (Snowflake, Airflow, Lambda, serverless APIs); at Arcadia, inherited and modernized a TypeScript/NestJS/Kotlin/Postgres/EKS estate while shipping care-management features and agentic delivery infrastructure.
+          <strong class="font-semibold text-fg">Built the SDLC Arcadia engineering runs on</strong>: first to bring Cursor to the org after the acquisition, introduced rules, skills and hooks for coding agents, then designed the Wave SDLC and the agentic delivery system on it. The entire engineering org now builds on it (150+ repositories, 160 contributors); the software factory is next.
         </li>
         <li class="font-body text-base text-fg-2 leading-relaxed pl-4 border-l-2 border-[var(--color-border)]">
-          <strong class="font-semibold text-fg">Building with LLMs since ChatGPT launched (Nov 2022), agent-first ever since</strong>: Anthropic Claude 2 hackathon (2023). Author of Model Citizen, the open-source control plane for coding agents: 22 releases and 530 merged pull requests since September 2026. More than 1,000 merged pull requests across 40+ personal repositories, most of it shipped with coding agents in 2026.
+          <strong class="font-semibold text-fg">Agent evaluation and guardrails, open source</strong>: author of Model Citizen, which grades every shell command an agent runs by risk before it executes, and ruleprobe, which scores agent-rule detectors against labelled and held-out corpora.
         </li>
         <li class="font-body text-base text-fg-2 leading-relaxed pl-4 border-l-2 border-[var(--color-border)]">
-          <strong class="font-semibold text-fg">Lived experience on every side</strong>: Obama 2012 field organizer → DNC research analyst → DNC data engineer → CareJourney SE → Director → VPE → Arcadia VPE.
+          <strong class="font-semibold text-fg">CareJourney acquisition (July 2024)</strong>: helped build the company from the ground up into a $20M+ platform sold to Arcadia. As VPE, led engineering through the deal and owned IT/tech due diligence end-to-end.
+        </li>
+        <li class="font-body text-base text-fg-2 leading-relaxed pl-4 border-l-2 border-[var(--color-border)]">
+          <strong class="font-semibold text-fg">Building with LLMs since ChatGPT launched (Nov 2022), agent-first ever since</strong>: Claude 2 hackathon (2023), AI coding tools for CareJourney developers (Dec 2023), and 1,000+ merged pull requests across 40+ personal repos, most with coding agents in 2026.
         </li>
       </ul>
     </section>
@@ -197,13 +224,18 @@ const skillGroups = [
               </div>
               <time class="font-body text-sm text-fg-dim whitespace-nowrap shrink-0">{job.dateRange}</time>
             </div>
-            <ul class="mt-3 space-y-1.5 list-none p-0">
-              {job.bullets.map((bullet) => (
-                <li class="font-body text-sm sm:text-base text-fg-2 leading-relaxed pl-4 relative before:absolute before:left-0 before:top-[0.6em] before:w-1 before:h-1 before:rounded-full before:bg-fg-dim">
-                  {bullet}
-                </li>
-              ))}
-            </ul>
+            {(job.groups ?? [{ label: '', bullets: job.bullets ?? [] }]).map((group) => (
+              <>
+                {group.label && <p class="resume-group-label font-body font-semibold text-sm text-fg mt-4">{group.label}</p>}
+                <ul class={`${group.label ? 'mt-1.5' : 'mt-3'} space-y-1.5 list-none p-0`}>
+                  {group.bullets.map((bullet) => (
+                    <li class="font-body text-sm sm:text-base text-fg-2 leading-relaxed pl-4 relative before:absolute before:left-0 before:top-[0.6em] before:w-1 before:h-1 before:rounded-full before:bg-fg-dim">
+                      {bullet}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ))}
           </article>
         ))}
 
